@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LawyerJTK Form</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚖️</text></svg>">
+    <link rel="stylesheet" href="form-styles.css?v=1.2">
+</head>
+<body>
+    <div class="form-header-top">
+        <a href="/" class="back-link">← Back to Home</a>
+        <div class="logo">⚖️ Litigation</div>
+        <h1>Get Our Services</h1>
+        <p class="form-subtitle">Fill out the form below and we'll get back to you within 24 hours</p>
+    </div>
+
+    <div class="form-container">
+        <!-- Left Navigation Card -->
+        <div class="navigation-card">
+            <h3>Sections</h3>
+            <nav class="form-navigation">
+                <button type="button" class="nav-item active" data-section="personal">
+                    <span class="nav-number">1</span>
+                    <span class="nav-text">Personal Information</span>
+                    <span class="nav-status"></span>
+                </button>
+                <button type="button" class="nav-item" data-section="employment">
+                    <span class="nav-number">2</span>
+                    <span class="nav-text">Employment Information</span>
+                    <span class="nav-status"></span>
+                </button>
+                <button type="button" class="nav-item" data-section="case">
+                    <span class="nav-number">3</span>
+                    <span class="nav-text">Case Information</span>
+                    <span class="nav-status"></span>
+                </button>
+                <button type="button" class="nav-item" data-section="additional">
+                    <span class="nav-number">4</span>
+                    <span class="nav-text">Additional Information</span>
+                    <span class="nav-status"></span>
+                </button>
+                <button type="button" class="nav-item" data-section="terms">
+                    <span class="nav-number">5</span>
+                    <span class="nav-text">Terms & Conditions</span>
+                    <span class="nav-status"></span>
+                </button>
+            </nav>
+        </div>
+
+        <!-- Right Form Card -->
+        <div class="form-card">
+            <form id="consultationForm" class="consultation-form">
+            <!-- Personal Information -->
+            <div class="form-section active" data-section-content="personal">
+                <h2 class="section-title">Personal Information</h2>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="firstName">First Name <span class="required">*</span></label>
+                        <input type="text" id="firstName" name="firstName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName">Last Name <span class="required">*</span></label>
+                        <input type="text" id="lastName" name="lastName" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Email Address <span class="required">*</span></label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number <span class="required">*</span></label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Address</label>
+                    <input type="text" id="address" name="address" placeholder="Street Address (Optional)">
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="city">City</label>
+                        <input type="text" id="city" name="city">
+                    </div>
+                    <div class="form-group">
+                        <label for="state">State</label>
+                        <input type="text" id="state" name="state">
+                    </div>
+                    <div class="form-group">
+                        <label for="zipCode">Zip Code</label>
+                        <input type="text" id="zipCode" name="zipCode">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Employment Information -->
+            <div class="form-section" data-section-content="employment">
+                <h2 class="section-title">Employment Information</h2>
+
+                <div class="form-group">
+                    <label for="employerName">Current/Former Employer Name <span class="required">*</span></label>
+                    <input type="text" id="employerName" name="employerName" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="jobTitle">Your Job Title <span class="required">*</span></label>
+                        <input type="text" id="jobTitle" name="jobTitle" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="employmentStatus">Employment Status <span class="required">*</span></label>
+                        <select id="employmentStatus" name="employmentStatus" required>
+                            <option value="">Select Status</option>
+                            <option value="currently-employed">Currently Employed</option>
+                            <option value="terminated">Terminated</option>
+                            <option value="resigned">Resigned</option>
+                            <option value="laid-off">Laid Off</option>
+                            <option value="suspended">Suspended</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="hireDate">Date of Hire</label>
+                        <input type="date" id="hireDate" name="hireDate">
+                    </div>
+                    <div class="form-group">
+                        <label for="terminationDate">Date of Termination (if applicable)</label>
+                        <input type="date" id="terminationDate" name="terminationDate">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Case Information -->
+            <div class="form-section" data-section-content="case">
+                <h2 class="section-title">Case Information</h2>
+
+                <div class="form-group">
+                    <label for="serviceCase">Service Case <span class="required">*</span></label>
+                    <select id="serviceCase" name="serviceCase" required>
+                        <option value="">Select Service Case</option>
+                        <option value="low-cost">Low Cost - RM 5,000 (Labour Court or Department of Labour)</option>
+                        <option value="medium-cost">Medium Cost - RM 10,000 (Industrial Court)</option>
+                        <option value="high-cost">High Cost - RM 15,000 (Industrial Court)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="disputeType">Type of Dispute <span class="required">*</span></label>
+                    <select id="disputeType" name="disputeType" required>
+                        <option value="">Select Type</option>
+                        <option value="wrongful-termination">Wrongful Termination</option>
+                        <option value="discrimination">Discrimination</option>
+                        <option value="harassment">Harassment</option>
+                        <option value="wage-dispute">Wage & Hour Dispute</option>
+                        <option value="retaliation">Retaliation</option>
+                        <option value="constructive-dismissal">Constructive Dismissal</option>
+                        <option value="breach-contract">Breach of Contract</option>
+                        <option value="severance">Severance Negotiation</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="incidentDate">When did the incident occur? <span class="required">*</span></label>
+                    <input type="date" id="incidentDate" name="incidentDate" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="caseDescription">Please describe your situation <span class="required">*</span></label>
+                    <textarea id="caseDescription" name="caseDescription" rows="6" required placeholder="Provide details about what happened, including dates, witnesses, and any relevant documentation you may have..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="desiredOutcome">What outcome are you seeking?</label>
+                    <textarea id="desiredOutcome" name="desiredOutcome" rows="3" placeholder="e.g., Compensation, Reinstatement, Settlement, etc."></textarea>
+                </div>
+            </div>
+
+            <!-- Additional Information -->
+            <div class="form-section" data-section-content="additional">
+                <h2 class="section-title">Additional Information</h2>
+
+                <div class="form-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="hasEvidence" id="hasEvidence">
+                        <span>I have evidence/documentation related to my case</span>
+                    </label>
+                </div>
+
+                <div class="form-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="hasWitnesses" id="hasWitnesses">
+                        <span>There are witnesses to the incident</span>
+                    </label>
+                </div>
+
+                <div class="form-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="hasReportedHR" id="hasReportedHR">
+                        <span>I have reported this to HR or management</span>
+                    </label>
+                </div>
+
+                <div class="form-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="hasLegalDeadline" id="hasLegalDeadline">
+                        <span>I believe there may be a legal deadline approaching</span>
+                    </label>
+                </div>
+
+                <div class="form-group">
+                    <label for="hearAbout">How did you hear about us? <span class="required">*</span></label>
+                    <select id="hearAbout" name="hearAbout" required>
+                        <option value="">Select One</option>
+                        <option value="google">Google Search</option>
+                        <option value="social-media">Social Media</option>
+                        <option value="referral">Referral</option>
+                        <option value="advertisement">Advertisement</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="additionalComments">Additional Comments</label>
+                    <textarea id="additionalComments" name="additionalComments" rows="4" placeholder="Any other information you'd like to share..."></textarea>
+                </div>
+            </div>
+
+            <!-- Terms & Conditions -->
+            <div class="form-section" data-section-content="terms">
+                <h2 class="section-title">Terms & Conditions</h2>
+                <div class="form-group">
+                    <label class="checkbox-label agreement-label">
+                        <input type="checkbox" name="agreeTerms" id="agreeTerms" required>
+                        <span>I agree that this consultation does not create an attorney-client relationship and that my information will be kept confidential <span class="required">*</span></span>
+                    </label>
+                </div>
+
+                <div class="form-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="agreeContact" id="agreeContact">
+                        <span>I agree to be contacted via email or phone regarding my consultation</span>
+                    </label>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="form-actions">
+                    <button type="submit" class="submit-btn">Submit Request</button>
+                    <p class="form-note"><span class="required">*</span> Required fields. We'll review your case as soon as possible.</p>
+                </div>
+            </div>
+            </form>
+
+            <!-- Success Message (Hidden by default) -->
+            <div id="successMessage" class="success-message">
+                <div class="success-icon">✓</div>
+                <h2>Thank You!</h2>
+                <p>Your request has been submitted successfully.</p>
+                <p>We'll review your case and get back to you within 24 hours.</p>
+                <a href="index.html" class="back-home-btn">Back to Home</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="form-footer">
+        <p class="footer-copyright">© 2026 POWERED BY RUBIX TECHNOLOGY</p>
+    </footer>
+
+    <script src="form-script.js"></script>
+</body>
+</html>
